@@ -1,0 +1,6 @@
+a = int(input("Ingrese un numero: "))
+b = int(input("Igrese otro numero: "))
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)
